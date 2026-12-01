@@ -124,7 +124,7 @@ def test_plugin_registers_multi_client_buttons_and_two_stage_publish():
     assert "prepare_publish" in source
     assert "confirm_publish" in source
     assert "confirm_token" in source
-    assert manifest["UBencodeHelper"]["version"] == "1.3.2"
+    assert manifest["UBencodeHelper"]["version"] == "1.3.3"
 
 
 def test_notifications_append_source_percentage_to_absolute_mbps():

@@ -7,7 +7,7 @@ import requests
 
 _CENTER_URL = "https://encode.wuzf.top:53501"
 _CLIENT_NAME = "UBencode"
-CLIENT_VERSION = "1.6.2"
+CLIENT_VERSION = "2.0.3"
 _CLIENT_VERSION = CLIENT_VERSION
 
 

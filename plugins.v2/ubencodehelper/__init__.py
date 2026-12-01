@@ -28,7 +28,7 @@ class UBencodeHelper(_PluginBase):
     plugin_name = "UBencode 助手"
     plugin_desc = "绑定压制中心、领取任务并将 UBits 源种推送到 MoviePilot 下载器。"
     plugin_icon = "ffmpeg.png"
-    plugin_version = "1.3.2"
+    plugin_version = "1.3.3"
     plugin_author = "panyugoodboy"
     author_url = "https://github.com/panyugoodboy/MoviePilot-Plugins"
     plugin_config_prefix = "ubencodehelper_"
